@@ -10,3 +10,15 @@ Add dependencies
 ```sh
 $ make install
 ```
+
+### Check lint and format
+
+```sh
+$ make lint
+```
+
+### Fix lint and format
+
+```sh
+$ make lint-fix
+```
